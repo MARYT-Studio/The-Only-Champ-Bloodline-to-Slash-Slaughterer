@@ -1,0 +1,13 @@
+/*
+!.gitignore
+
+!/config/
+config/roughlyenoughitems/
+
+!/defaultconfigs/
+!/kubejs/
+!/patchouli_books/
+!/LICENSE
+
+!/configureddefaults/
+/configureddefaults/README.md

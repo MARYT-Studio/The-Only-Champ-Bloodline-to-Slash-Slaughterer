@@ -1,0 +1,1 @@
+resourcePacks:["vanilla","mod_resources","file/Minecraft-Mod-Language-Modpack-Converted-1.20.1.zip","builtin/gaia_sound_pack","delightful:overhauls","file/MandalasGUI+Whitemode_1.20.5r.zip","file/MandalasGUI_AddOn+Modded+Whitemode_1.20.4.zip"]
