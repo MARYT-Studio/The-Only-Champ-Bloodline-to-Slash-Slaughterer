@@ -1,0 +1,121 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "63B0DF40E1D660C4"
+	group: "69987B0E5A0CB383"
+	id: "63B0DF40E1D660C4"
+	images: [{
+		click: "https://www.mcmod.cn/class/13185.html"
+		height: 1.0d
+		hover: ["点击这里，打开[妖怪们的归家]模组MCMOD百科页面"]
+		image: "youkaishomecoming:block/bags/green_tea_bag_top"
+		rotation: 0.0d
+		width: 1.0d
+		x: 4.5d
+		y: 0.0d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			description: [
+				"如果你还记得这个物品的画风，是的，它回来了。"
+				"可能是现在最接近你记忆中那个竹和风的模组。它带来了日系的农作物、食物，当然还有一些建筑装饰方块。"
+				"除了你很熟悉的查配方之外，它有一本指南书，可以作为参考。丢了也没关系，可以在这个任务里反复领取。"
+			]
+			disable_toast: true
+			icon: "urushi:cheese_gyudon_with_onsen_egg"
+			id: "4020100DA58964D3"
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "1430CD1F1F18733F"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "urushi:urushi_book"
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					id: "110928BD90767FCC"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "urushi:kakuriyo_book"
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
+			]
+			subtitle: "新的竹和风。"
+			tasks: [{
+				id: "0DFD6DBABE46460A"
+				title: "漆"
+				type: "checkmark"
+			}]
+			title: "漆"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"除了农作物以外，主要的内容是以水生生物和下界生物为食物的附属。除了可以钓到新的鱼来做菜以外，水中的怪物也可以变成食物。"
+				"这些模组你一定曾经玩过，它们也很简单，放心好了。"
+			]
+			icon: "aquaculturedelight:large_fish_with_vegetables"
+			id: "01C83C45459A02CE"
+			rewards: [{
+				id: "0E864CD85A18B70B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			subtitle: "你很熟悉的潘马斯农场替代品。"
+			tasks: [{
+				id: "1F7A9BA8ADC64C2C"
+				title: "农夫乐事全家桶"
+				type: "checkmark"
+			}]
+			title: "农夫乐事全家桶"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"这个模组添加了大量画风精美的日式食物、装饰、"
+				"... 可以挑战的怪物和BOSS。"
+				"即使是它的食物部分，有些食物也有特别的机制，例如“怪肉”。一般来说，这个模组当中看起来好看的食物是可以放心吃的。"
+				""
+				"你不放心的话，我也给你准备好了教程。"
+				"右边那个&2绿色的方形按钮&r就是教程的入口。"
+			]
+			disable_toast: true
+			icon: "youkaishomecoming:camellia"
+			id: "5DDAB96DC14B110F"
+			rewards: [{
+				id: "2176A7C72770A91B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			subtitle: "不只是食物模组。"
+			tasks: [{
+				id: "6703D441AC3664AC"
+				title: "妖怪们的归家"
+				type: "checkmark"
+			}]
+			title: "妖怪们的归家"
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+	title: "食物模组的简介"
+}

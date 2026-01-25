@@ -1,0 +1,473 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1794F9AB2089C2B6"
+	group: "69987B0E5A0CB383"
+	icon: {
+		Count: 1
+		id: "patchouli:guide_book"
+		tag: {
+			"patchouli:book": "apotheosis:apoth_chronicle"
+		}
+	}
+	id: "1794F9AB2089C2B6"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			description: [
+				"满打满算，JEI三页拔刀剑。"
+				""
+				"我只说三件最重要的事："
+				"有情怀拔刀 - 日系附属【及其扩展】，我们加满了。"
+				"有数值怪拔刀 - 传世之刃及其同作者的附属，我们基本都加了。"
+				""
+				"我再重复一次，这里【不锁伤害】，也没有其他任何类型的限制。模组作者写出来什么样，你玩到的就是什么样。"
+				""
+				"不知道你上次玩到没戴锁的拔刀剑是什么时候啊，呵呵。"
+			]
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					Parent: {
+						AttackAmplifier: 0.0f
+						ComboRoot: "slashblade:standby"
+						Damage: 0
+						ModelName: "heartbladeunoffical:model/heartblade/natureblade.obj"
+						RepairCounter: 0
+						SpecialAttackType: "heartbladeunoffical:windy_phantom_sword"
+						SpecialEffects: [
+							"heartbladeunoffical:eternal"
+							"heartbladeunoffical:strength"
+						]
+						StandbyRenderType: 1b
+						SummonedSwordColor: -16711918
+						SummonedSwordColorInverse: 0b
+						TargetEntity: 0
+						TextureName: "heartbladeunoffical:model/heartblade/natureblade.png"
+						_onClick: 0b
+						adjustXYZ: [
+							0.0d
+							0.0d
+							0.0d
+						]
+						baseAttackModifier: 30.0f
+						currentCombo: "slashblade:none"
+						fallDecreaseRate: 0.0f
+						isBroken: 0b
+						isDefaultBewitched: 1b
+						isSealed: 0b
+						killCount: 0
+						lastActionTime: 0L
+						maxDamage: 2000
+						proudSoul: 0
+						translationKey: "item.heartbladeunoffical.natureblade"
+					}
+				}
+				id: "slashblade:slashblade"
+				tag: {
+					Enchantments: [{
+						id: "minecraft:unbreaking"
+						lvl: 10s
+					}]
+					bladeState: {
+						AttackAmplifier: 0.0f
+						ComboRoot: "slashblade:standby"
+						Damage: 0
+						ModelName: "heartbladeunoffical:model/heartblade/natureblade.obj"
+						RepairCounter: 0
+						SpecialAttackType: "heartbladeunoffical:windy_phantom_sword"
+						SpecialEffects: [
+							"heartbladeunoffical:eternal"
+							"heartbladeunoffical:strength"
+						]
+						StandbyRenderType: 1b
+						SummonedSwordColor: -16711918
+						SummonedSwordColorInverse: 0b
+						TargetEntity: 0
+						TextureName: "heartbladeunoffical:model/heartblade/natureblade.png"
+						_onClick: 0b
+						adjustXYZ: [
+							0.0d
+							0.0d
+							0.0d
+						]
+						baseAttackModifier: 30.0f
+						currentCombo: "slashblade:none"
+						fallDecreaseRate: 0.0f
+						isBroken: 0b
+						isDefaultBewitched: 1b
+						isSealed: 0b
+						killCount: 0
+						lastActionTime: 0L
+						maxDamage: 2000
+						proudSoul: 0
+						translationKey: "item.heartbladeunoffical.natureblade"
+					}
+				}
+			}
+			id: "7391704A0724B5B6"
+			rewards: [
+				{
+					auto: "disabled"
+					command: "/tell @p 你知道规矩是什么："
+					console: true
+					exclude_from_claim_all: true
+					icon: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "lostbladereborn:model/lostblade/zangetsu/zangetsu.obj"
+								RepairCounter: 0
+								SpecialAttackType: "lostbladereborn:moon_drive"
+								StandbyRenderType: 1b
+								SummonedSwordColor: -10752
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "lostbladereborn:model/lostblade/zangetsu/zangetsu.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 20.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 2000
+								proudSoul: 0
+								translationKey: "item.lostbladereborn.zangetsu"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							Enchantments: [
+								{
+									id: "minecraft:unbreaking"
+									lvl: 3s
+								}
+								{
+									id: "minecraft:sharpness"
+									lvl: 5s
+								}
+								{
+									id: "minecraft:power"
+									lvl: 5s
+								}
+								{
+									id: "minecraft:thorns"
+									lvl: 3s
+								}
+							]
+							ExAttributeModifiers: [
+								{
+									Amount: 0.1d
+									AttributeName: "minecraft:generic.attack_damage"
+									Name: "atk50"
+									Operation: 1
+									Slot: "mainhand"
+									UUID: [I;
+										393078905
+										1057964079
+										-1457071315
+										1740552012
+									]
+								}
+								{
+									Amount: 0.1d
+									AttributeName: "minecraft:generic.attack_speed"
+									Name: "atk51"
+									Operation: 1
+									Slot: "mainhand"
+									UUID: [I;
+										-1472865407
+										-675526903
+										-1733265265
+										-227674815
+									]
+								}
+							]
+							bladeState: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "lostbladereborn:model/lostblade/zangetsu/zangetsu.obj"
+								RepairCounter: 0
+								SpecialAttackType: "lostbladereborn:moon_drive"
+								StandbyRenderType: 1b
+								SummonedSwordColor: -10752
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "lostbladereborn:model/lostblade/zangetsu/zangetsu.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 20.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 2000
+								proudSoul: 0
+								translationKey: "item.lostbladereborn.zangetsu"
+							}
+							exmo_nbt: {
+								ModifierEntry: [{
+									EntryID: "atk5"
+									Level: 1
+								}]
+							}
+						}
+					}
+					id: "55142F6FB8B8115B"
+					silent: true
+					team_reward: false
+					title: "很帅对吧？"
+					type: "command"
+				}
+				{
+					auto: "disabled"
+					command: "/tell @p 想要，你得自己来拿"
+					console: true
+					exclude_from_claim_all: true
+					icon: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade:model/named/yamato.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:judgement_cut"
+								StandbyRenderType: 1b
+								SummonedSwordColor: -13421569
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade:model/named/yamato.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 7.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 40
+								proudSoul: 0
+								translationKey: "item.slashblade.yamato"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							Enchantments: [
+								{
+									id: "minecraft:soul_speed"
+									lvl: 2s
+								}
+								{
+									id: "minecraft:power"
+									lvl: 5s
+								}
+								{
+									id: "minecraft:feather_falling"
+									lvl: 4s
+								}
+							]
+							ExAttributeModifiers: [{
+								Amount: -0.1d
+								AttributeName: "minecraft:generic.attack_damage"
+								Name: "atk70"
+								Operation: 1
+								Slot: "mainhand"
+								UUID: [I;
+									-1582614211
+									1273446897
+									-1976291880
+									-1750421513
+								]
+							}]
+							bladeState: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade:model/named/yamato.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:judgement_cut"
+								StandbyRenderType: 1b
+								SummonedSwordColor: -13421569
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade:model/named/yamato.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 7.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 40
+								proudSoul: 0
+								translationKey: "item.slashblade.yamato"
+							}
+							exmo_nbt: {
+								ModifierEntry: [{
+									EntryID: "atk7"
+									Level: 1
+								}]
+							}
+						}
+					}
+					id: "139CB77860CC919A"
+					silent: true
+					team_reward: false
+					title: "很想要对吧？"
+					type: "command"
+				}
+			]
+			subtitle: "什么帅就有什么。"
+			tasks: [{
+				id: "47E252F3AC7DAB60"
+				title: "读完下面的文字"
+				type: "checkmark"
+			}]
+			title: "有啥拔刀剑啊？"
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"我只说一件最重要的事："
+				"对于那些不是纯数值的饰品，它们的机制都会写在饰品本身的物品描述当中。每个都写的很清楚，千万不要戴上饰品之后，才发现它的机制是自己不喜欢的。"
+				""
+				"想要饰品栏位？你再完成一下这个任务还能给你再加，量大管饱。"
+				""
+				"在这里，你总是可以选择“我全都要”，而不受到任何“发展线路”或者其他名堂的不必要限制。"
+				"你就该吃【最好的】，而不是吃【剩下的】。"
+			]
+			icon: {
+				Count: 1
+				id: "celestial_artifacts:heirloom_necklace"
+				tag: {
+					ExCurioAttributeModifiers: [
+						{
+							Amount: 0.2d
+							AttributeName: "minecraft:generic.luck"
+							Name: "curios12"
+							Operation: 0
+							UUID: "2ea44d96-47ac-3ffe-9401-2252edea4825"
+						}
+						{
+							Amount: 0.2d
+							AttributeName: "minecraft:generic.armor"
+							Name: "curios11"
+							Operation: 0
+							UUID: "8ba5bcf0-49a0-3461-a8df-0667853fa9d2"
+						}
+					]
+					exmo_nbt: {
+						ModifierEntry: [{
+							EntryID: "curios1"
+							Level: 1
+						}]
+					}
+				}
+			}
+			id: "3DC7175D3D5450DA"
+			rewards: [
+				{
+					command: "/curios add charm @p 10"
+					elevate_perms: true
+					id: "5C145C0735BEAE27"
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/curios add ring @p 10"
+					elevate_perms: true
+					id: "52F09A3AA5DBBB04"
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/curios add necklace @p 10"
+					elevate_perms: true
+					id: "72AAFB295B76CCC0"
+					silent: true
+					type: "command"
+				}
+			]
+			subtitle: "机制和纯数值都有，只管体验！"
+			tasks: [{
+				id: "167AC139AC9193B9"
+				title: "读完下面的文字"
+				type: "checkmark"
+			}]
+			title: "这包的饰品都有啥？"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"如果你是第一次游玩这个模组，那我只介绍最重要的两件事："
+				""
+				"这个模组几乎是一个纯粹的怪物模组，新增了大量可爱的怪物娘。当然也有少数不太可爱的。"
+				"这个模组也添加了不少食物，有些具有特殊的效果；品尝这些食物同样也有助于提高你的血量上限。"
+				""
+				"好了，无论你是不是第一次游玩这个模组，作为见面礼，这个小树妖玩偶送给你。"
+			]
+			icon: "grimoireofgaia:doll_dryad"
+			id: "157D0896C884EFFD"
+			rewards: [
+				{
+					id: "71D95F891BCF7FE2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3D090A70F1706D54"
+					item: "grimoireofgaia:doll_dryad"
+					type: "item"
+				}
+			]
+			subtitle: "是的，没错，它回来了。"
+			tasks: [{
+				id: "5423821D873518AC"
+				title: "盖亚魔典"
+				type: "checkmark"
+			}]
+			title: "盖亚魔典"
+			x: 3.5d
+			y: 0.0d
+		}
+	]
+	title: "主要模组的简介"
+}

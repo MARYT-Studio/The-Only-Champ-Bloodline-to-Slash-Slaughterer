@@ -7,8 +7,6 @@
 	#Determining the count for enchanted proud soul when blade be broken.
 	#Range: 1 ~ 64
 	max_enchanted_proudsoul_drop = 10
-	#Does crafting sum up the refine of all ingredients? If false, then it only takes the maximum refine.
-	do_crafting_sum_refine = true
 	#Determining the spawn chance of sabigatana.
 	#Range: 0.0 ~ 1.0
 	sabigatana_spawn_chance = 0.05
@@ -59,4 +57,6 @@
 	trapezohedron_max_refine = 2147483647
 	#Example: 'minecraft:sharpness', That will prevent the enchantment from dropping the corresponding proudsoul tiny.
 	non-droppable_enchantments = []
+	#Does crafting sum up the refine of all ingredients? If false, then it only takes the maximum refine.
+	do_crafting_sum_refine = true
 

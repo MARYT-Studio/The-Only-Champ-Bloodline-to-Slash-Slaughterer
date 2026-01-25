@@ -17,13 +17,13 @@ summonAidProbability = 0.25
 #Range: 0 ~ 9223372036854775807
 outOfCombatResetThreshold = 1800
 #A list of Entities for summoning as aid.
-aidEntities = ["minecraft:zombie"]
+aidEntities = ["minecraft:zombie", "minecraft:skeleton", "minecraft:magma_cube", "grimoireofgaia:minotaurus", "grimoireofgaia:harpy", "minecraft:vindicator"]
 #A list of Entities for summoning as stronger aid.
-strongAidEntities = ["minecraft:wither_skeleton"]
+strongAidEntities = ["minecraft:wither_skeleton", "minecraft:zombified_piglin", "minecraft:magma_cube", "grimoireofgaia:bone_knight", "grimoireofgaia:flesh_lich", "minecraft:evoker", "grimoireofgaia:sphinx"]
 #A list of swimming Entities for summoning as aid.
-aidEntitiesInWater = ["minecraft:guardian"]
+aidEntitiesInWater = ["aqua_creepers:aqua_creeper", "grimoireofgaia:siren", "grimoireofgaia:cecaelia"]
 #A list of swimming Entities for summoning as stronger aid.
-strongAidEntitiesInWater = ["minecraft:guardian"]
+strongAidEntitiesInWater = ["minecraft:guardian", "grimoireofgaia:mermaid", "grimoireofgaia:naga"]
 #If Director summoned more mobs than this, save the exceeded mobs for next battle.
 #Don't set this too large, otherwise large quantities of mobs will make significant lag.
 #Range: 0 ~ 200

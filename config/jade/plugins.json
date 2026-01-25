@@ -51,6 +51,12 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "l2hostility": {
+    "mob": true
+  },
+  "exmodifier": {
+    "element": true
+  },
   "delightful": {
     "crop_progress": true,
     "pie_icons": true,

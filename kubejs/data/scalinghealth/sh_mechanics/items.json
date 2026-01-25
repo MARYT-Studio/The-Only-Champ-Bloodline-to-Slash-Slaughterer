@@ -1,0 +1,10 @@
+{
+  "cursedHeartChange": -1,
+  "enchantedHeartChange": -1,
+  "chanceHeartChange": -1,
+  "heartCrystalBonusRegen": 1,
+  "heartCrystalLevelCost": 3,
+  "heartCrystalHealthIncrease": 1,
+  "powerCrystalLevelCost": 3,
+  "powerCrystalDamageIncrease": 0.5
+}

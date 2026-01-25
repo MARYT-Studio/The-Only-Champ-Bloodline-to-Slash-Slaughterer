@@ -1,0 +1,184 @@
+{
+	default_autoclaim_rewards: "disabled"
+	default_consume_items: false
+	default_quest_disable_jei: false
+	default_quest_shape: "circle"
+	default_reward_team: false
+	detection_delay: 200
+	disable_gui: false
+	drop_book_on_death: false
+	drop_loot_crates: false
+	emergency_items: [{
+		Count: 1
+		ForgeCaps: {
+			Parent: {
+				AttackAmplifier: 0.0f
+				ComboRoot: "slashblade:standby"
+				Damage: 0
+				ModelName: "slashblade_addon:model/fluorescentbar/fluorescent_bar.obj"
+				RepairCounter: 0
+				SpecialAttackType: "slashblade:judgement_cut"
+				StandbyRenderType: 2b
+				SummonedSwordColor: -13421569
+				SummonedSwordColorInverse: 0b
+				TargetEntity: 0
+				TextureName: "slashblade_addon:model/fluorescentbar/fluorescent_bar.png"
+				_onClick: 0b
+				adjustXYZ: [
+					0.0d
+					0.0d
+					0.0d
+				]
+				baseAttackModifier: 2.0f
+				currentCombo: "slashblade:none"
+				fallDecreaseRate: 0.0f
+				isBroken: 0b
+				isDefaultBewitched: 0b
+				isSealed: 0b
+				killCount: 0
+				lastActionTime: 0L
+				maxDamage: 1561
+				proudSoul: 0
+				translationKey: "item.slashblade_addon.fluorescent_bar"
+			}
+		}
+		id: "slashblade:slashblade"
+		tag: {
+			Enchantments: [{
+				id: "minecraft:unbreaking"
+				lvl: 3s
+			}]
+			ExAttributeModifiers: [{
+				Amount: 0.1d
+				AttributeName: "minecraft:generic.attack_damage"
+				Name: "atk60"
+				Operation: 1
+				Slot: "mainhand"
+				UUID: [I;
+					-1381758522
+					-601734337
+					-2063361491
+					-202938040
+				]
+			}]
+			bladeState: {
+				AttackAmplifier: 0.0f
+				ComboRoot: "slashblade:standby"
+				Damage: 0
+				ModelName: "slashblade_addon:model/fluorescentbar/fluorescent_bar.obj"
+				RepairCounter: 0
+				SpecialAttackType: "slashblade:judgement_cut"
+				StandbyRenderType: 2b
+				SummonedSwordColor: -13421569
+				SummonedSwordColorInverse: 0b
+				TargetEntity: 0
+				TextureName: "slashblade_addon:model/fluorescentbar/fluorescent_bar.png"
+				_onClick: 0b
+				adjustXYZ: [
+					0.0d
+					0.0d
+					0.0d
+				]
+				baseAttackModifier: 2.0f
+				currentCombo: "slashblade:none"
+				fallDecreaseRate: 0.0f
+				isBroken: 0b
+				isDefaultBewitched: 0b
+				isSealed: 0b
+				killCount: 0
+				lastActionTime: 0L
+				maxDamage: 1561
+				proudSoul: 0
+				translationKey: "item.slashblade_addon.fluorescent_bar"
+			}
+			exmo_nbt: {
+				ModifierEntry: [{
+					EntryID: "atk6"
+					Level: 1
+				}]
+			}
+		}
+	}]
+	emergency_items_cooldown: 10
+	grid_scale: 0.5d
+	hide_excluded_quests: false
+	icon: {
+		Count: 1
+		ForgeCaps: {
+			Parent: {
+				AttackAmplifier: 0.0f
+				ComboRoot: "slashblade:standby"
+				Damage: 0
+				ModelName: "slashblade:model/named/agito.obj"
+				RepairCounter: 0
+				SpecialAttackType: "slashblade:wave_edge"
+				StandbyRenderType: 2b
+				SummonedSwordColor: -13421569
+				SummonedSwordColorInverse: 0b
+				TargetEntity: 0
+				TextureName: "slashblade:model/named/agito_true.png"
+				_onClick: 0b
+				adjustXYZ: [
+					0.0d
+					0.0d
+					0.0d
+				]
+				baseAttackModifier: 5.0f
+				currentCombo: "slashblade:none"
+				fallDecreaseRate: 0.0f
+				isBroken: 0b
+				isDefaultBewitched: 0b
+				isSealed: 0b
+				killCount: 0
+				lastActionTime: 0L
+				maxDamage: 60
+				proudSoul: 0
+				translationKey: "item.slashblade.orotiagito_sealed"
+			}
+		}
+		id: "slashblade:slashblade"
+		tag: {
+			bladeState: {
+				AttackAmplifier: 0.0f
+				ComboRoot: "slashblade:standby"
+				Damage: 0
+				ModelName: "slashblade:model/named/agito.obj"
+				RepairCounter: 0
+				SpecialAttackType: "slashblade:wave_edge"
+				StandbyRenderType: 2b
+				SummonedSwordColor: -13421569
+				SummonedSwordColorInverse: 0b
+				TargetEntity: 0
+				TextureName: "slashblade:model/named/agito_true.png"
+				_onClick: 0b
+				adjustXYZ: [
+					0.0d
+					0.0d
+					0.0d
+				]
+				baseAttackModifier: 5.0f
+				currentCombo: "slashblade:none"
+				fallDecreaseRate: 0.0f
+				isBroken: 0b
+				isDefaultBewitched: 0b
+				isSealed: 0b
+				killCount: 0
+				lastActionTime: 0L
+				maxDamage: 60
+				proudSoul: 0
+				translationKey: "item.slashblade.orotiagito_sealed"
+			}
+		}
+	}
+	lock_message: ""
+	loot_crate_no_drop: {
+		boss: 0
+		monster: 600
+		passive: 4000
+	}
+	pause_game: false
+	progression_mode: "flexible"
+	show_lock_icons: false
+	title: "无尽杀戮之途"
+	version: 13
+}

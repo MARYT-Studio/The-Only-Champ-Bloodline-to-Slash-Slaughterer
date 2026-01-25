@@ -1,0 +1,325 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "791FBFCE0CEE4D60"
+	group: "0A3835B46780B53C"
+	icon: {
+		Count: 1
+		id: "patchouli:guide_book"
+		tag: {
+			"patchouli:book": "urushi:urushi_book"
+		}
+	}
+	id: "791FBFCE0CEE4D60"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"欢迎，我们唯一的勇士！"
+				"是的，即使你在和其他玩家联机，你也是唯一的勇士。你绝对不会相信，你在这儿可以多么勇敢。"
+				"拔刀剑。老战友。还是他。无需再费口舌介绍了。"
+				""
+				"我只说三件最重要的事："
+				"【无限量】供应拔刀剑，缺刀用了，打开【应急物品】，10秒倒计时结束，就会给你一把。"
+				"这里【不强制】收集、【不锁伤害】，想怎么用就怎么用。"
+				""
+				"战斗掉落的黄色箱子里能开出拔刀剑。"
+				""
+				"听懂，掌声。"
+			]
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					Parent: {
+						AttackAmplifier: 0.0f
+						ComboRoot: "slashblade:standby"
+						Damage: 0
+						ModelName: "slashblade:model/named/agito.obj"
+						RepairCounter: 0
+						SpecialAttackType: "slashblade:wave_edge"
+						StandbyRenderType: 2b
+						SummonedSwordColor: -13421569
+						SummonedSwordColorInverse: 0b
+						TargetEntity: 0
+						TextureName: "slashblade:model/named/agito_true.png"
+						_onClick: 0b
+						adjustXYZ: [
+							0.0d
+							0.0d
+							0.0d
+						]
+						baseAttackModifier: 5.0f
+						currentCombo: "slashblade:none"
+						fallDecreaseRate: 0.0f
+						isBroken: 0b
+						isDefaultBewitched: 0b
+						isSealed: 0b
+						killCount: 0
+						lastActionTime: 0L
+						maxDamage: 60
+						proudSoul: 0
+						translationKey: "item.slashblade.orotiagito_sealed"
+					}
+				}
+				id: "slashblade:slashblade"
+				tag: {
+					bladeState: {
+						AttackAmplifier: 0.0f
+						ComboRoot: "slashblade:standby"
+						Damage: 0
+						ModelName: "slashblade:model/named/agito.obj"
+						RepairCounter: 0
+						SpecialAttackType: "slashblade:wave_edge"
+						StandbyRenderType: 2b
+						SummonedSwordColor: -13421569
+						SummonedSwordColorInverse: 0b
+						TargetEntity: 0
+						TextureName: "slashblade:model/named/agito_true.png"
+						_onClick: 0b
+						adjustXYZ: [
+							0.0d
+							0.0d
+							0.0d
+						]
+						baseAttackModifier: 5.0f
+						currentCombo: "slashblade:none"
+						fallDecreaseRate: 0.0f
+						isBroken: 0b
+						isDefaultBewitched: 0b
+						isSealed: 0b
+						killCount: 0
+						lastActionTime: 0L
+						maxDamage: 60
+						proudSoul: 0
+						translationKey: "item.slashblade.orotiagito_sealed"
+					}
+				}
+			}
+			id: "493043F29B04AD95"
+			rewards: [{
+				id: "33BB53DF3B388571"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "slashblade_addon:model/fluorescentbar/fluorescent_bar.obj"
+							RepairCounter: 0
+							SpecialAttackType: "slashblade:judgement_cut"
+							StandbyRenderType: 2b
+							SummonedSwordColor: -13421569
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "slashblade_addon:model/fluorescentbar/fluorescent_bar.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
+							]
+							baseAttackModifier: 2.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 0b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 1561
+							proudSoul: 0
+							translationKey: "item.slashblade_addon.fluorescent_bar"
+						}
+					}
+					id: "slashblade:slashblade"
+					tag: {
+						Enchantments: [{
+							id: "minecraft:unbreaking"
+							lvl: 3s
+						}]
+						ExAttributeModifiers: [{
+							Amount: 0.1d
+							AttributeName: "minecraft:generic.attack_damage"
+							Name: "atk60"
+							Operation: 1
+							Slot: "mainhand"
+							UUID: [I;
+								-1381758522
+								-601734337
+								-2063361491
+								-202938040
+							]
+						}]
+						bladeState: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "slashblade_addon:model/fluorescentbar/fluorescent_bar.obj"
+							RepairCounter: 0
+							SpecialAttackType: "slashblade:judgement_cut"
+							StandbyRenderType: 2b
+							SummonedSwordColor: -13421569
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "slashblade_addon:model/fluorescentbar/fluorescent_bar.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
+							]
+							baseAttackModifier: 2.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 0b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 1561
+							proudSoul: 0
+							translationKey: "item.slashblade_addon.fluorescent_bar"
+						}
+						exmo_nbt: {
+							ModifierEntry: [{
+								EntryID: "atk6"
+								Level: 1
+							}]
+						}
+					}
+				}
+				title: "用坏了就回来应急物品拿啊。"
+				type: "item"
+			}]
+			subtitle: "第一大内容：拔刀剑"
+			tasks: [{
+				id: "76A25F8C4124EA11"
+				title: "读完下面的文字"
+				type: "checkmark"
+			}]
+			title: "这包玩啥（一）"
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"欢迎，我们唯一的勇士！"
+				"真的猛士，不但宝剑在手，而且挂满勋章。这才与你的勇武相称。"
+				""
+				"我只说三件最重要的事："
+				"我会给你提供【绝对充足】的饰品栏。"
+				"任何饰品都【不强制】佩戴，但是戴上后果自负。"
+				""
+				"战斗掉落的黄色箱子里能开出饰品。"
+				""
+				"听懂，掌声。"
+			]
+			icon: {
+				Count: 1
+				id: "celestial_artifacts:heirloom_necklace"
+				tag: {
+					ExCurioAttributeModifiers: [
+						{
+							Amount: 0.2d
+							AttributeName: "minecraft:generic.luck"
+							Name: "curios12"
+							Operation: 0
+							UUID: "2ea44d96-47ac-3ffe-9401-2252edea4825"
+						}
+						{
+							Amount: 0.2d
+							AttributeName: "minecraft:generic.armor"
+							Name: "curios11"
+							Operation: 0
+							UUID: "8ba5bcf0-49a0-3461-a8df-0667853fa9d2"
+						}
+					]
+					exmo_nbt: {
+						ModifierEntry: [{
+							EntryID: "curios1"
+							Level: 1
+						}]
+					}
+				}
+			}
+			id: "10253F865CE5EB0D"
+			rewards: [
+				{
+					command: "/curios add charm @p 10"
+					elevate_perms: true
+					id: "0B429D2D20B2BC77"
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/curios add ring @p 10"
+					elevate_perms: true
+					id: "38B8278197475C40"
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/curios add necklace @p 10"
+					elevate_perms: true
+					id: "56C71D8CD170FF96"
+					silent: true
+					type: "command"
+				}
+			]
+			subtitle: "第二大内容：饰品"
+			tasks: [{
+				id: "798A972168749E89"
+				title: "读完下面的文字"
+				type: "checkmark"
+			}]
+			title: "这包玩啥（二）"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			description: [
+				"欢迎，我们唯一的勇士！"
+				"真正的勇士绝不能是高攻纸防的玻璃大炮。所以你可以猛猛提升你的血量上限。"
+				""
+				"我只说三件最重要的事："
+				"心之水晶，吃多少给你加多少血量上限。"
+				"大家都很熟悉的生活调味料，吃食物加血量上限，覆盖了所有游戏里的615种食物，每种都算数。"
+				"生活调味料图鉴丢了没关系，这里可以反复领取。"
+				""
+				"你是最强的，就该吃最好的。"
+				""
+				"听懂，掌声。"
+			]
+			icon: "solcarrot:food_book"
+			id: "0FC921077BCF31EE"
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				id: "7F57BF66B21E5276"
+				item: "solcarrot:food_book"
+				team_reward: false
+				title: "用坏了就回来应急物品拿啊。"
+				type: "item"
+			}]
+			subtitle: "第三大内容：血量上限"
+			tasks: [{
+				id: "78C68B3642A7C320"
+				title: "读完下面的文字"
+				type: "checkmark"
+			}]
+			title: "这包玩啥（三）"
+			x: 5.5d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"介绍本整合包的三大主要模组"
+		"你其实已经很熟悉它们了"
+		"所以我会只讲重点"
+		"绝不耽误你猛猛开杀！"
+	]
+	title: "新人必看"
+}

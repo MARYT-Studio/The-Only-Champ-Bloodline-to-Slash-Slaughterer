@@ -2,9 +2,9 @@
 #config
 [Config]
 	#totem effect active?
-	active = true
+	active = false
 	#wake up can reset totem effect cooldown?
-	can_reset = true
+	can_reset = false
 	#totem effect cooldown(tick)
 	#Range: > 0
 	totem_cooldown = 36000

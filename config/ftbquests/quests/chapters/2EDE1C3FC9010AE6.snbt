@@ -1,0 +1,206 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2EDE1C3FC9010AE6"
+	group: "69987B0E5A0CB383"
+	icon: {
+		Count: 1
+		id: "apotheosis:gem"
+		tag: {
+			affix_data: {
+				rarity: "apotheosis:rare"
+			}
+			gem: "apotheosis:overworld/royalty"
+		}
+	}
+	id: "2EDE1C3FC9010AE6"
+	images: [{
+		click: "https://www.mcmod.cn/class/1708.html"
+		height: 1.0d
+		hover: ["点击这里，打开[神化]模组的MCMOD百科页面。"]
+		image: "apotheosis:items/gems/endersurge"
+		rotation: 0.0d
+		width: 1.0d
+		x: -0.5d
+		y: -1.0d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			description: [
+				"这个模组你或许在别处见过，但不熟悉它的全部内容，只零零碎碎地知道它和装备词条、附魔之类的东西有关。"
+				""
+				"没关系，它有游戏内的指南书。"
+				""
+				"如果这本书弄丢了，你可以在这个任务反复领取；如果你觉得指南书仍然没有解答你的疑惑，右边的这颗宝石将通往模组的教程网页。"
+			]
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "apotheosis:gem"
+				tag: {
+					affix_data: {
+						rarity: "apotheosis:rare"
+					}
+					gem: "apotheosis:overworld/royalty"
+				}
+			}
+			id: "411FC6C7BBFCD3A1"
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				id: "3E0E16AE9CB68216"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "apotheosis:apoth_chronicle"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			subtitle: "属性、词条、附魔，与强化装备有关的模组。"
+			tasks: [{
+				id: "76EE026B5850CE63"
+				title: "神化"
+				type: "checkmark"
+			}]
+			title: "神化"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			description: [
+				"是的，就是铁+熔炉=铁熔炉，越好的材料做的熔炉速度越快的那个老模组。"
+				""
+				"不需要多余的花里胡哨。"
+			]
+			icon: "ironfurnaces:diamond_furnace"
+			id: "7D1C54B0526BB5E2"
+			rewards: [{
+				id: "55F285210CF5C946"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			subtitle: "简单粗暴的加速方式。"
+			tasks: [{
+				id: "207264B10D2CDF43"
+				title: "更多熔炉"
+				type: "checkmark"
+			}]
+			title: "更多熔炉"
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			description: [
+				"是的，就是铁+箱子=铁箱子，钻石箱子特别大，水晶箱子能显示里面的物品的那个老模组。"
+				""
+				"不需要多余的花里胡哨。"
+			]
+			icon: "ironchest:crystal_chest"
+			id: "4ED3AC521A620AB7"
+			rewards: [{
+				id: "6AAD4FC94F01C950"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			subtitle: "简单粗暴的储存方式。"
+			tasks: [{
+				id: "1A001C3676A9595A"
+				title: "更多熔炉"
+				type: "checkmark"
+			}]
+			title: "更多箱子"
+			x: -0.5d
+			y: 0.5d
+		}
+		{
+			description: [
+				"这个饰品本身没有什么强大的效果，只是会给你自动地、缓慢地恢复饥饿度。"
+				"除此之外，它会漂浮在你身边，有点可爱。"
+				""
+				"很有我个人特色的礼物，送给你。"
+				"感谢你把这些任务都看完。"
+			]
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "catburger:cat_burger"
+				tag: {
+					ExCurioAttributeModifiers: [
+						{
+							Amount: 0.2d
+							AttributeName: "minecraft:generic.armor"
+							Name: "curios11"
+							Operation: 0
+							UUID: "9e3f3d45-dd00-317d-91b1-ad446ef9e52e"
+						}
+						{
+							Amount: 0.02d
+							AttributeName: "minecraft:generic.attack_speed"
+							Name: "curios13"
+							Operation: 1
+							UUID: "638ebdf9-7fe6-37e2-900f-8dff334febb8"
+						}
+					]
+					exmo_nbt: {
+						ModifierEntry: [{
+							EntryID: "curios1"
+							Level: 1
+						}]
+					}
+				}
+			}
+			id: "63DA7F4390DFC49F"
+			rewards: [{
+				auto: "disabled"
+				exclude_from_claim_all: true
+				id: "0835524B0E8D62C5"
+				item: {
+					Count: 1
+					id: "catburger:cat_burger"
+					tag: {
+						ExCurioAttributeModifiers: [
+							{
+								Amount: 0.2d
+								AttributeName: "minecraft:generic.armor"
+								Name: "curios11"
+								Operation: 0
+								UUID: "9e3f3d45-dd00-317d-91b1-ad446ef9e52e"
+							}
+							{
+								Amount: 0.02d
+								AttributeName: "minecraft:generic.attack_speed"
+								Name: "curios13"
+								Operation: 1
+								UUID: "638ebdf9-7fe6-37e2-900f-8dff334febb8"
+							}
+						]
+						exmo_nbt: {
+							ModifierEntry: [{
+								EntryID: "curios1"
+								Level: 1
+							}]
+						}
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			subtitle: "猫猫汉堡。"
+			tasks: [{
+				id: "3D9715AC50FFCAF4"
+				title: "猫猫汉堡"
+				type: "checkmark"
+			}]
+			title: "猫猫汉堡"
+			x: 1.0d
+			y: 0.5d
+		}
+	]
+	title: "其他模组"
+}

@@ -1,0 +1,356 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1E6B356DE3B8DB27"
+	group: "0A3835B46780B53C"
+	icon: "enigmaticlegacy:cursed_ring"
+	id: "1E6B356DE3B8DB27"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			description: [
+				"难度会随着时间一直增加，放心好了。"
+				"怪物会变得越来越强，会的，放心好了。"
+				""
+				"我只说一件最重要的事："
+				"领取奖励就可以把难度归零。"
+				""
+				"听懂，掌声。"
+			]
+			disable_toast: true
+			icon: "scalinghealth:heart_crystal"
+			id: "2588A1629137EEAF"
+			rewards: [{
+				auto: "disabled"
+				command: "/tell @p 想屁吃。"
+				console: true
+				exclude_from_claim_all: true
+				id: "52FDB33510B5B008"
+				silent: true
+				team_reward: false
+				title: "我真的打不过，救我！救我啊！"
+				type: "command"
+			}]
+			subtitle: "放心，不是你最害怕的那个模组。"
+			tasks: [{
+				disable_toast: true
+				id: "632F9AE3BFE3A448"
+				title: "读完下面的文字"
+				type: "checkmark"
+			}]
+			title: "难度"
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"你已经在新人必看部分听到我提及两次黄色箱子，就是这个，CS同款，劲爆开箱，没错。"
+				"打怪会掉落，能开出四类东西：和怪物掉落物一样的物品，以及拔刀剑、饰品和食物，对应了三大主要模组。"
+				""
+				"我只说三件最重要的事："
+				"这个箱子是【额外】的掉落，它的掉率不吃加成，但【不覆盖】怪物原本的掉落。"
+				"开箱动画可以按ESC跳过，【奖励照发】，背包满了奖品会掉在地上。"
+				"任务奖励中的这个饰品请务必戴好，只有你戴着它的时候，你开箱才不需要钥匙。和之前一样，无需介意这个饰品的名字，&l即使介意&r，也建议你戴好它。"
+				""
+				"听懂，掌声。"
+			]
+			icon: {
+				Count: 1
+				id: "csgobox:csgo_box"
+				tag: {
+					BoxItemInfo: {
+						drop: 0.0f
+						entity: [
+							"minecraft:zombie"
+							"minecraft:skeleton"
+						]
+						grade1: [
+							"minecraft:stone_sword.withTags{Damage:0}"
+							"minecraft:iron_axe.withTags{Damage:0}"
+							"minecraft:iron_shovel.withTags{Damage:0}"
+							"minecraft:iron_pickaxe.withTags{Damage:0}"
+							"minecraft:iron_axe.withTags{Damage:0}"
+							"minecraft:iron_hoe.withTags{Damage:0}"
+							"minecraft:iron_sword.withTags{Damage:0}"
+						]
+						grade2: [
+							"minecraft:golden_sword.withTags{Damage:0}"
+							"minecraft:golden_axe.withTags{Damage:0}"
+							"minecraft:golden_axe.withTags{Damage:0}"
+							"minecraft:golden_pickaxe.withTags{Damage:0}"
+							"minecraft:golden_shovel.withTags{Damage:0}"
+						]
+						grade3: [
+							"minecraft:diamond_shovel.withTags{Damage:0}"
+							"minecraft:diamond_pickaxe.withTags{Damage:0}"
+							"minecraft:diamond_hoe.withTags{Damage:0}"
+						]
+						grade4: [
+							"minecraft:diamond_axe.withTags{Damage:0}"
+							"minecraft:diamond_sword.withTags{Damage:0}"
+						]
+						grade5: [
+							"minecraft:netherite_sword.withTags{Damage:0,Enchantments:[{id:\"minecraft:sharpness\",lvl:4s},{id:\"minecraft:fire_aspect\",lvl:1s},{id:\"minecraft:sweeping\",lvl:2s}],RepairCost:7}"
+							"minecraft:netherite_axe.withTags{Damage:0}"
+							"minecraft:netherite_pickaxe.withTags{Damage:0}"
+							"minecraft:netherite_shovel.withTags{Damage:0}"
+							"minecraft:netherite_hoe.withTags{Damage:0}"
+						]
+						key: "csgobox:csgo_key0"
+						name: "Weapons Supply Box"
+						random: [I;
+							2
+							5
+							6
+							20
+							625
+						]
+					}
+				}
+			}
+			id: "090EA75E0A4A63CD"
+			rewards: [{
+				id: "13F3AD2AB1E0D9EA"
+				item: {
+					Count: 1
+					id: "celestial_artifacts:gold_ring"
+					tag: {
+						ExCurioAttributeModifiers: [
+							{
+								Amount: 0.02d
+								AttributeName: "minecraft:generic.attack_speed"
+								Name: "curios13"
+								Operation: 1
+								UUID: "3d0fd613-ecf0-3d05-917a-057c6ae6da83"
+							}
+							{
+								Amount: 0.2d
+								AttributeName: "minecraft:generic.luck"
+								Name: "curios12"
+								Operation: 0
+								UUID: "33ecde23-3c99-3145-9147-8d12d747313c"
+							}
+						]
+						RepairCost: 0
+						display: {
+							Name: "{\"text\":\"“这怪物这么难打你就给我这点奖励？”\"}"
+						}
+						exmo_nbt: {
+							ModifierEntry: [{
+								EntryID: "curios1"
+								Level: 1
+							}]
+						}
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "是的，CS同款开箱！"
+			tasks: [{
+				id: "7A6E4932A86D7B1C"
+				title: "读完下面的文字"
+				type: "checkmark"
+			}]
+			title: "开箱"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"是的，还在追你。在你战斗过程中，我会往你身边投放怪物；怪物的数量和强度会被控制得恰到好处，【确保】你能够将它们【尽数斩杀】。"
+				""
+				"我只说一件最重要的事："
+				"这次的机制和你记忆中的那个截然相反。这次，如果你一直刮不死怪物，那么游戏【绝对不会】在你面前刷增援怪物，【确保】你的游戏体验。"
+				""
+				"听懂，掌声。"
+			]
+			icon: "enigmaticlegacy:cursed_ring"
+			id: "1F593D0E36EFB403"
+			rewards: [{
+				id: "4AF5CAC02618AFA6"
+				item: "minecraft:totem_of_undying"
+				type: "item"
+			}]
+			subtitle: "打怪生怪，还在追我？"
+			tasks: [{
+				id: "74B16A03BC4AB017"
+				title: "读完下面的文字"
+				type: "checkmark"
+			}]
+			title: "增援"
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"这次我们把事情变得简单一些。"
+				""
+				"任务奖励中的这个饰品请务必戴好，只有你戴着它的时候，你才可以免除失明、缓慢、虚弱、反胃这几个影响你战斗的DEBUFF。无需介意这个饰品的名字，&l即使介意&r，也建议你戴好它。"
+				""
+				"听懂，掌声。"
+			]
+			icon: {
+				Count: 1
+				id: "celestial_artifacts:gold_ring"
+				tag: {
+					ExCurioAttributeModifiers: [
+						{
+							Amount: 0.02d
+							AttributeName: "minecraft:generic.attack_speed"
+							Name: "curios13"
+							Operation: 1
+							UUID: "3d0fd613-ecf0-3d05-917a-057c6ae6da83"
+						}
+						{
+							Amount: 0.2d
+							AttributeName: "minecraft:generic.luck"
+							Name: "curios12"
+							Operation: 0
+							UUID: "33ecde23-3c99-3145-9147-8d12d747313c"
+						}
+					]
+					RepairCost: 0
+					display: {
+						Name: "{\"text\":\"“我打不过，我真的打不过，救我啊！”\"}"
+					}
+					exmo_nbt: {
+						ModifierEntry: [{
+							EntryID: "curios1"
+							Level: 1
+						}]
+					}
+				}
+			}
+			id: "49E96CCB1AC08793"
+			rewards: [{
+				id: "5B60EF1DAF201E91"
+				item: {
+					Count: 1
+					id: "celestial_artifacts:gold_ring"
+					tag: {
+						ExCurioAttributeModifiers: [
+							{
+								Amount: 0.02d
+								AttributeName: "minecraft:generic.attack_speed"
+								Name: "curios13"
+								Operation: 1
+								UUID: "3d0fd613-ecf0-3d05-917a-057c6ae6da83"
+							}
+							{
+								Amount: 0.2d
+								AttributeName: "minecraft:generic.luck"
+								Name: "curios12"
+								Operation: 0
+								UUID: "33ecde23-3c99-3145-9147-8d12d747313c"
+							}
+						]
+						RepairCost: 0
+						display: {
+							Name: "{\"text\":\"“我打不过，我真的打不过，救我啊！”\"}"
+						}
+						exmo_nbt: {
+							ModifierEntry: [{
+								EntryID: "curios1"
+								Level: 1
+							}]
+						}
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "这个饰品可以帮你免除DEBUFF困扰。"
+			tasks: [{
+				id: "3D281EC7758B2127"
+				title: "读完下面的文字"
+				type: "checkmark"
+			}]
+			title: "DEBUFF"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			description: [
+				"为了保证你的游戏体验，这里的精英怪&l很弱&r。"
+				""
+				"我只说两件最重要的事："
+				"当你看到你的血条上方弹出一个彩色的名字时，这就是精英怪刷出来了。名字的颜色就是这个精英怪光环的颜色，你看到哪里有这个颜色，就去哪里把精英怪做掉。当然，你要放着不管也可以。"
+				"这里的精英怪真的很弱。真的很弱。真的很弱。"
+				""
+				"听懂，掌声。"
+			]
+			disable_toast: true
+			icon: "minecraft:skeleton_skull"
+			id: "3EFFE939FB6396C7"
+			rewards: [{
+				auto: "disabled"
+				command: "/tell @p 想屁吃。"
+				console: true
+				exclude_from_claim_all: true
+				id: "0DB07FDCA70CB15A"
+				silent: true
+				team_reward: false
+				title: "我真的打不过，救我！救我啊！"
+				type: "command"
+			}]
+			subtitle: "放心，也不是你最害怕的那个模组。"
+			tasks: [{
+				disable_toast: true
+				id: "61CF6DA0674A0176"
+				title: "读完下面的文字"
+				type: "checkmark"
+			}]
+			title: "精英"
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			description: [
+				"这里的掉落物很多，而且不少还不能堆叠？"
+				"&l是的，是的，我知道&r。"
+				"你还要问有没有大容量的背包，对吧？"
+				""
+				"&l可能有，但不重要&r。"
+				""
+				"我只说两件最重要的事："
+				"打开背包，点击左上角的垃圾桶图标，就可以打开垃圾桶。东西放进去之后，只要退出这个界面，东西就&l永远保存在里面了&r。&l拿不出来的那种&r。"
+				"当你感觉你的背包空间不够用的时候，多用这个功能。"
+				""
+				"听懂，掌声。"
+			]
+			disable_toast: true
+			icon: "minecraft:barrier"
+			id: "77C0D49C2A08AB2B"
+			rewards: [{
+				auto: "disabled"
+				command: "/tell @p 自己做。"
+				console: true
+				exclude_from_claim_all: true
+				icon: "sophisticatedbackpacks:backpack"
+				id: "33A929A503793774"
+				silent: true
+				team_reward: false
+				title: "那你给我个背包！求你了！"
+				type: "command"
+			}]
+			subtitle: "你的背包满了是吧？"
+			tasks: [{
+				disable_toast: true
+				id: "428E91563085EAD5"
+				title: "读完下面的文字"
+				type: "checkmark"
+			}]
+			title: "垃圾桶"
+			x: 5.5d
+			y: 1.5d
+		}
+	]
+	subtitle: [
+		"我就知道你想先看这个"
+		"那我会介绍本整合包的主要特色机制！"
+	]
+	title: "但我不是新人"
+}

@@ -37,5 +37,5 @@
 	#probability of kakuriyo portal generation (large number : rare)
 	"kakuriyo portal(1～2147483647)" = 65
 	#Send a message when you use old version
-	"version message (true/false)" = true
+	"version message (true/false)" = false
 
