@@ -1,0 +1,31 @@
+#If player's killing interval shorter than this ticks, consider as fast kill.
+#Range: 0 ~ 9223372036854775807
+fastKillThreshold = 400
+#If player fast-killing more than this time, make something happen.
+#Range: > 1
+fastKillActionThreshold = 3
+#Probability to summon marker slime. 0-1 float.
+#Range: 0.0 ~ 1.0
+summonMarkerProbability = 0.25
+#If player recapture marked slime more than this time, make something happen.
+#Range: > 1
+recaptureActionThreshold = 5
+#Probability to summon aid. 0-1 float.
+#Range: 0.0 ~ 1.0
+summonAidProbability = 0.25
+#If player is out-of-combat more than this ticks, reset Director records.
+#Range: 0 ~ 9223372036854775807
+outOfCombatResetThreshold = 1800
+#A list of Entities for summoning as aid.
+aidEntities = ["minecraft:zombie"]
+#A list of Entities for summoning as stronger aid.
+strongAidEntities = ["minecraft:wither_skeleton"]
+#A list of swimming Entities for summoning as aid.
+aidEntitiesInWater = ["minecraft:guardian"]
+#A list of swimming Entities for summoning as stronger aid.
+strongAidEntitiesInWater = ["minecraft:guardian"]
+#If Director summoned more mobs than this, save the exceeded mobs for next battle.
+#Don't set this too large, otherwise large quantities of mobs will make significant lag.
+#Range: 0 ~ 200
+maxMobsInOneBattle = 20
+

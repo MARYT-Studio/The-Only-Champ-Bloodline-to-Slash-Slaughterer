@@ -1,0 +1,10 @@
+#If true, enables all broadcast or notification like features.
+shouldNotifyPlayers = false
+#Mob should be killed in this time of attacks.
+#Too large value make battles very hard, now you have benn warned.
+#Range: 0 ~ 20
+mobShouldDieWithinThisAttacks = 10
+#If the player's HP is lower than this value, protect player from losing face.
+#Range: 0.0 ~ 1.7976931348623157E308
+protectPlayersAtThisHP = 1.0
+
