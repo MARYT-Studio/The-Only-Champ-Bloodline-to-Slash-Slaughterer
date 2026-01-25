@@ -11,3 +11,5 @@ config/roughlyenoughitems/
 
 !/configureddefaults/
 /configureddefaults/README.md
+config/oculus.properties
+config/xaerominimap_entities.json
