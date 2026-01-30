@@ -1,0 +1,360 @@
+
+#═══════════════════════════════════════════════════════════════
+#Kuva Lich System Configuration
+#赤毒玄骸系统配置
+#═══════════════════════════════════════════════════════════════
+[kuva_lich]
+	#
+	#═══ Debug Logging / 调试日志 ═══
+	#Enable detailed debug logging
+	#启用详细调试日志
+	enableDetailedLogging = false
+	#
+	#═══ Shield System / 护盾系统 ═══
+	#Shield cap multiplier (based on max health)
+	#护盾上限倍率(基于最大生命值)
+	#Formula: Shield Cap = Max Health × Shield Attribute × This Multiplier
+	#公式: 护盾上限 = 最大生命值 × 护盾属性 × 此倍率
+	#Example: 0.5 means shield cap is 50% of max health when shield attribute = 1.0
+	#示例: 0.5 表示当护盾属性=1.0时,护盾上限为最大生命值的50%
+	#Range: 0.0 ~ 10.0
+	shieldCapMultiplier = 0.5
+	#
+	#═══ Item Confiscation System / 物品没收系统 ═══
+	#Item confiscation chance (%)
+	#物品没收概率(%)
+	#Range: 0.0 ~ 100.0
+	confiscationChance = 1.0
+	#Requiem Ultimatum drop chance after successful decryption (%)
+	#成功破解后安魂通牒掉落几率(%)
+	#Range: 0.0 ~ 100.0
+	requiemUltimatumDropChance = 25.0
+	#
+	#═══ Decryption Progress / 解密进度 ═══
+	#Minimum decryption progress per kill
+	#每次击杀获得的最小解密进度
+	#Range: > 0
+	minDecryptionProgress = 3
+	#Maximum decryption progress per kill
+	#每次击杀获得的最大解密进度
+	#Range: > 0
+	maxDecryptionProgress = 5
+	#First stage decryption requirement
+	#第一阶段解密所需点数
+	#Range: > 1
+	firstStage = 60
+	#Second stage decryption requirement
+	#第二阶段解密所需点数
+	#Range: > 1
+	secondStage = 84
+	#Third stage decryption requirement
+	#第三阶段解密所需点数
+	#Range: > 1
+	thirdStage = 120
+	#Master kill point multiplier
+	#击杀赤毒玄骸的额外点数倍率
+	#Range: 1.0 ~ 1.7976931348623157E308
+	masterPotionMultiplier = 5.0
+	#
+	#═══ Damage System / 伤害系统 ═══
+	#Display all damage numbers
+	#显示所有伤害数字
+	damageDisplay = false
+	#Enable damage number display (floating damage text)
+	#启用伤害跳字显示(飘字效果)
+	#When disabled, no damage packets will be sent to client
+	#关闭时将不会向客户端发送伤害数据包
+	enableDamageNumbers = true
+	#Enable true damage system (bypass setHealth and damage reduction)
+	#启用真伤系统(绕过setHealth和伤害减免)
+	#When enabled, will find and cache the real health field of entities
+	#启用时将查找并缓存实体真正的血量字段
+	#This bypasses custom health systems like Apollyon
+	#这会绕过自定义血量系统如Apollyon
+	#When disabled, will use standard setHealth method
+	#禁用时将使用标准的setHealth方法
+	enableTrueDamage = true
+	#Battle damage boost per second
+	#战斗中每秒伤害提升
+	#Range: 0.0 ~ 1.7976931348623157E308
+	battleBoost = 0.075
+	#Damage reduction per failed decryption
+	#每次解密失败的伤害削减
+	#Range: 0.0 ~ 1.7976931348623157E308
+	reducedDamage = 0.1
+	#Enemy damage increase per failed decryption
+	#每次解密失败敌人伤害提升
+	#Range: 0.0 ~ 1.7976931348623157E308
+	increaseDamage = 0.25
+	#
+	#═══ Weapon Level System / 武器等级系统 ═══
+	#Weapon level benchmark
+	#武器等级基准
+	#Range: > 0
+	benchmarkLevel = 45
+	#Base minimum weapon level
+	#基础最低武器等级
+	#Range: > 0
+	baseMinimumLevel = 5
+	#Base maximum weapon level
+	#基础最高武器等级
+	#Range: > 0
+	baseMaximumLevel = 25
+	#Minimum level cap increase per upgrade
+	#每次升级的最小等级下限提升
+	#Range: > 0
+	minimumLevelCapIncrease = 3
+	#Maximum level cap increase per upgrade
+	#每次升级的最大等级上限提升
+	#Range: > 0
+	maximumLevelCapIncrease = 6
+	#Absolute minimum weapon level
+	#绝对最低武器等级
+	#Range: > 0
+	minimumLevel = 25
+	#Absolute maximum weapon level
+	#绝对最高武器等级
+	#Range: > 0
+	maximumLevel = 60
+	#Weapon upgrade multiplier (Requiem Evolve)
+	#武器升级倍率(安魂之融)
+	#Range: 0.0 ~ 1.7976931348623157E308
+	upgradeMultiplier = 0.1
+	#Weapon upgrade limit
+	#武器升级次数上限
+	#Range: > 0
+	upgradeLimit = 999
+	#
+	#═══ Weapon Kill Stack System / 武器击杀叠层系统 ═══
+	#Weapon stack decay time (ticks), 200 ticks = 10 seconds
+	#武器叠层持续时间(ticks)，200 ticks = 10秒
+	#Range: 20 ~ 6000
+	weaponStackDecayTicks = 200
+	#Base damage x status effects max stacks
+	#基础伤害 x 目标身上的每种异常状态最大层数
+	#Range: 1 ~ 100
+	maxStacksBaseDamage = 20
+	#Multishot max stacks
+	#多重射击最大层数
+	#Range: 1 ~ 100
+	maxStacksMultishot = 5
+	#Melee crit multiplier max stacks
+	#近战暴击伤害最大层数
+	#Range: 1 ~ 100
+	maxStacksMeleeCritMult = 4
+	#Trigger chance max stacks
+	#触发几率最大层数
+	#Range: 1 ~ 100
+	maxStacksTriggerChance = 4
+	#Attack range max stacks
+	#攻击范围最大层数
+	#Range: 1 ~ 100
+	maxStacksAttackRange = 5
+	#Attack speed max stacks
+	#攻击速度最大层数
+	#Range: 1 ~ 100
+	maxStacksAttackSpeed = 5
+	#Bursting radius max stacks
+	#爆炸半径最大层数
+	#Range: 1 ~ 100
+	maxStacksBurstingRadius = 5
+	#Firing rate max stacks
+	#射速最大层数
+	#Range: 1 ~ 100
+	maxStacksFiringRate = 10
+	#
+	#═══ Warframe Kill Stack System / 战甲击杀叠层系统 ═══
+	#Warframe stack decay time (ticks), 400 ticks = 20 seconds
+	#战甲叠层持续时间(ticks)，400 ticks = 20秒
+	#Range: 20 ~ 6000
+	warframeStackDecayTicks = 400
+	#Health max stacks
+	#生命值最大层数
+	#Range: 1 ~ 100
+	maxStacksHealth = 20
+	#Shield max stacks
+	#护盾容量最大层数
+	#Range: 1 ~ 100
+	maxStacksShield = 20
+	#Armor max stacks
+	#护甲最大层数
+	#Range: 1 ~ 100
+	maxStacksArmor = 20
+	#Sprint speed max stacks
+	#冲刺速度最大层数
+	#Range: 1 ~ 100
+	maxStacksSprintSpeed = 20
+	#Shield recovery rate max stacks
+	#护盾恢复速率最大层数
+	#Range: 1 ~ 100
+	maxStacksShieldRecoveryRate = 20
+	#Shield recovery delay max stacks
+	#护盾恢复延迟最大层数
+	#Range: 1 ~ 100
+	maxStacksShieldRecoveryDelay = 20
+	#Fire protection max stacks
+	#火焰抗性最大层数
+	#Range: 1 ~ 100
+	maxStacksFireProtection = 20
+	#Electric protection max stacks
+	#电击抗性最大层数
+	#Range: 1 ~ 100
+	maxStacksElectricProtection = 20
+	#Homologous protection max stacks
+	#同源抗性最大层数
+	#Range: 1 ~ 100
+	maxStacksHomologousProtection = 20
+	#Response rate max stacks
+	#恢复生命值倍率最大层数
+	#Range: 1 ~ 100
+	maxStacksResponseRate = 20
+	#Item drop multiplier max stacks
+	#战利品掉落倍率最大层数
+	#Range: 1 ~ 100
+	maxStacksItemDropMultiplier = 20
+	#Digging speed max stacks
+	#挖掘速度最大层数
+	#Range: 1 ~ 100
+	maxStacksDiggingSpeed = 20
+	#
+	#═══ Entity Spawning / 实体生成 ═══
+	#Kuva Lich spawn weight
+	#赤毒玄骸生成权重
+	#Range: > 1
+	kuvaLichSpawnWeight = 5
+	#Kuva Lich minimum spawn count
+	#赤毒玄骸最小生成数量
+	#Range: > 1
+	kuvaLichMinSpawnCount = 1
+	#Kuva Lich maximum spawn count
+	#赤毒玄骸最大生成数量
+	#Range: > 1
+	kuvaLichMaxSpawnCount = 1
+	#Kuva Slave spawn weight
+	#赤毒奴仆生成权重
+	#Range: > 1
+	kuvaSlaveSpawnWeight = 10
+	#Kuva Slave minimum spawn count
+	#赤毒奴仆最小生成数量
+	#Range: > 1
+	kuvaSlaveMinSpawnCount = 1
+	#Kuva Slave maximum spawn count
+	#赤毒奴仆最大生成数量
+	#Range: > 1
+	kuvaSlaveMaxSpawnCount = 3
+
+#
+#═══════════════════════════════════════════════════════════════
+#Kuva Weapon Base Attributes Configuration
+#赤毒武器基础属性配置
+#═══════════════════════════════════════════════════════════════
+[kuva_weapon]
+	#Weapon attribute multiplier
+	#武器属性倍率
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attributeMultiplier = 1.5
+	#
+	#Kuva Shildeg / 赤毒希尔德
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackDamageKuvaShildeg = 44.0
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackSpeedKuvaShildeg = 0.7
+	#Range: -1.0 ~ 1.0
+	movementSpeedKuvaShildeg = -0.2
+	#
+	#Pennant / 尖幡
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackDamagePennant = 28.0
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackSpeedPennant = 1.1
+	#Range: -1.0 ~ 1.0
+	movementSpeedPennant = 0.025
+	#
+	#Guandao Prime / 关刀Prime
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackDamageGuandaoPrime = 16.0
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackSpeedGuandaoPrime = 2.0
+	#Range: -1.0 ~ 1.0
+	movementSpeedGuandaoPrime = 0.075
+	#
+	#Paracesis / 心智之殁
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackDamageParacesis = 34.0
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackSpeedParacesis = 0.9
+	#Range: -1.0 ~ 1.0
+	movementSpeedParacesis = -0.1
+	#
+	#Arca Titron / 弧电振子锤
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackDamageArcaTitron = 38.0
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackSpeedArcaTitron = 0.75
+	#Range: -1.0 ~ 1.0
+	movementSpeedArcaTitron = -0.15
+	#
+	#Reaper Prime / 收割者Prime
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackDamageReaperPrime = 18.0
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackSpeedReaperPrime = 1.75
+	#Range: -1.0 ~ 1.0
+	movementSpeedReaperPrime = 0.05
+	#
+	#Vitrica / 金璃剑
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackDamageVitrica = 50.0
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackSpeedVitrica = 0.65
+	#Range: -1.0 ~ 1.0
+	movementSpeedVitrica = -0.2
+	#
+	#Gram Prime / 格拉姆Prime
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackDamageGramPrime = 46.0
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackSpeedGramPrime = 0.7
+	#Range: -1.0 ~ 1.0
+	movementSpeedGramPrime = -0.15
+	#
+	#Sancti Magistar / 圣洁执法者
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackDamageSanctiMagistar = 36.0
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackSpeedSanctiMagistar = 0.85
+	#Range: -1.0 ~ 1.0
+	movementSpeedSanctiMagistar = -0.075
+	#
+	#Destreza Prime / 技巧之剑Prime
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackDamageDestrezaPrime = 24.0
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackSpeedDestrezaPrime = 1.4
+	#Range: -1.0 ~ 1.0
+	movementSpeedDestrezaPrime = 0.125
+	#
+	#Prisma Veritux / 棱晶真理巨剑
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackDamagePrismaVeritux = 100.0
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackSpeedPrismaVeritux = 0.45
+	#Range: -1.0 ~ 1.0
+	movementSpeedPrismaVeritux = -0.6
+	#
+	#Machete / 马谢特砍刀
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackDamageMachete = 32.0
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackSpeedMachete = 1.55
+	#Range: -1.0 ~ 1.0
+	movementSpeedMachete = 0.025
+	#
+	#Caustacyst / 灼蚀变体镰
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackDamageCaustacyst = 28.0
+	#Range: 0.0 ~ 1.7976931348623157E308
+	attackSpeedCaustacyst = 1.3
+	#Range: -1.0 ~ 1.0
+	movementSpeedCaustacyst = 0.125
+

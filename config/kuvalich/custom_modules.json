@@ -1,0 +1,225 @@
+// ═══════════════════════════════════════════════════════════════
+// 赤毒玄骸 - 自定义模组配置文件
+// Kuva Lich - Custom Modules Configuration
+// ═══════════════════════════════════════════════════════════════
+//
+// 【配置说明 / Configuration Guide】
+//
+// name: 模组显示名称，支持颜色代码
+//       Module display name, supports color codes
+//       示例 / Example: "&6血腥收割者", "&c&l炎魔之刃"
+//
+// category: 模组类别 / Module category
+//   - "item": 武器模组 / Weapon module
+//   - "warframe": 战甲模组 / Warframe module
+//
+// rarity: 稀有度 / Rarity
+//   - "common": 青铜 / Bronze
+//   - "uncommon": 白银 / Silver
+//   - "rare": 黄金 / Gold
+//   - "prime": Prime
+//
+// type: 模组类型，同类型不能共存 / Module type, same type cannot coexist
+//
+// conflictTags: 冲突标签，拥有相同标签的模组不能共存
+//               Conflict tags, modules with same tag cannot coexist
+//
+// attributes: 属性列表，数值为百分比（1.0 = 100%）
+//             Attribute list, values are percentage (1.0 = 100%)
+//
+// enabled: 是否启用，设为false可临时禁用
+//          Is enabled, set false to disable
+//
+// ═══════════════════════════════════════════════════════════════
+// 【颜色代码 / Color Codes】
+// ═══════════════════════════════════════════════════════════════
+//
+// 使用 & 符号 + 代码，例如 &6 表示金色
+// Use & symbol + code, e.g. &6 for gold color
+//
+// --- 颜色 / Colors ---
+// &0 黑色/Black       &1 深蓝/Dark Blue   &2 深绿/Dark Green  &3 深青/Dark Aqua
+// &4 深红/Dark Red    &5 紫色/Purple      &6 金色/Gold        &7 灰色/Gray
+// &8 深灰/Dark Gray   &9 蓝色/Blue        &a 绿色/Green       &b 青色/Aqua
+// &c 红色/Red         &d 粉色/Pink        &e 黄色/Yellow      &f 白色/White
+//
+// --- 格式 / Formats ---
+// &l 粗体/Bold        &m 删除线/Strike    &n 下划线/Underline
+// &o 斜体/Italic      &r 重置/Reset
+//
+// 组合示例 / Combination Examples:
+// "&6&l金色粗体" = 金色粗体文字 / Gold bold text
+// "&c炎&6魔&e之刃" = 多色文字 / Multi-color text
+// "&5&o神秘紫卡" = 紫色斜体 / Purple italic text
+//
+// ═══════════════════════════════════════════════════════════════
+// 【可用武器属性 / Available Item Attributes】
+// ═══════════════════════════════════════════════════════════════
+//
+// --- 基础伤害 / Base Damage ---
+// meleeDamage: 近战伤害 / Melee damage
+// remoteDamage: 远程伤害 / Remote damage
+// arrowDamage: 箭矢伤害 / Arrow damage
+// projectileDamage: 弹射物伤害 / Projectile damage
+// magicDamage: 魔法伤害 / Magic damage
+//
+// --- 攻击属性 / Attack Attributes ---
+// multishot: 多重射击 / Multishot
+// attackSpeed: 攻击速度 / Attack speed
+// attackRange: 攻击范围 / Attack range
+// firing_rate: 射速 / Firing rate
+// bursting_radius: 爆炸半径 / Bursting radius
+//
+// --- 暴击属性 / Critical Attributes ---
+// meleeCriticalStrikeProbability: 近战暴击率 / Melee crit chance
+// meleeCriticalStrikeMultiplier: 近战暴击倍率 / Melee crit multiplier
+// remoteCriticalStrikeProbability: 远程暴击率 / Remote crit chance
+// remoteCriticalStrikeMultiplier: 远程暴击倍率 / Remote crit multiplier
+//
+// --- 冲刺攻击 / Dash Attack ---
+// dashMeleeCriticalStrikeProbability: 冲刺暴击率 / Dash crit chance
+// dashAttackRange: 冲刺攻击范围 / Dash attack range
+// dashTriggerChance: 冲刺触发几率 / Dash trigger chance
+//
+// --- 触发属性 / Trigger Attributes ---
+// triggerChance: 触发几率 / Trigger chance
+// triggerTime: 触发持续时间 / Trigger duration
+//
+// --- 元素伤害 / Elemental Damage ---
+// fire: 火焰 / Fire
+// ice: 冰冻 / Ice
+// poison: 毒素 / Poison
+// electricity: 电击 / Electricity
+//
+// --- 复合元素 / Combined Elements ---
+// gas: 毒气(火+毒) / Gas (Fire+Poison)
+// radiation: 辐射(火+电) / Radiation (Fire+Electricity)
+// magnetic: 磁力(冰+电) / Magnetic (Ice+Electricity)
+// corrosion: 腐蚀(毒+电) / Corrosion (Poison+Electricity)
+// explosion: 爆炸(火+冰) / Explosion (Fire+Ice)
+// virus: 病毒(冰+毒) / Virus (Ice+Poison)
+//
+// --- 物理伤害 / Physical Damage ---
+// slash: 切割 / Slash
+// puncture: 穿刺 / Puncture
+// impact: 冲击 / Impact
+//
+// --- 克制伤害 / Bane Damage ---
+// bane_of_undefined: 未定义生物克星 / Bane of undefined
+// bane_of_undead: 亡灵克星 / Bane of undead
+// bane_of_arthropod: 节肢动物克星 / Bane of arthropod
+// bane_of_illager: 灾厄村民克星 / Bane of illager
+//
+// --- 特殊属性 / Special Attributes ---
+// baseDamageWhenNotCriticalStrike: 非暴击时基础伤害 / Base damage when not crit
+//
+// --- 击杀叠层(武器) / Kill Stacks (Weapon) ---
+// killStackBaseDamage: 击杀叠加基础伤害 / Kill stack base damage
+// killStackMultishot: 击杀叠加多重射击 / Kill stack multishot
+// killStackMeleeCriticalMultiplier: 击杀叠加近战暴伤 / Kill stack melee crit mult
+// killStackTriggerChance: 击杀叠加触发几率 / Kill stack trigger chance
+// killStackAttackRange: 击杀叠加攻击范围 / Kill stack attack range
+// killStackAttackSpeed: 击杀叠加攻击速度 / Kill stack attack speed
+// killStackBurstingRadius: 击杀叠加爆炸半径 / Kill stack bursting radius
+// killStackFiringRate: 击杀叠加射速 / Kill stack firing rate
+//
+// ═══════════════════════════════════════════════════════════════
+// 【可用战甲属性 / Available Warframe Attributes】
+// ═══════════════════════════════════════════════════════════════
+//
+// --- 基础属性 / Base Attributes ---
+// health: 生命值 / Health
+// shield: 护盾 / Shield
+// armor: 护甲 / Armor
+// sprintSpeed: 冲刺速度 / Sprint speed
+//
+// --- 固定上限属性 / Fixed Cap Attributes ---
+// fixedHealth: 固定生命值上限 / Fixed health cap
+// fixedShield: 固定护盾上限 / Fixed shield cap
+// fixedArmor: 固定护甲上限 / Fixed armor cap
+//
+// --- 护盾属性 / Shield Attributes ---
+// shieldRecoveryRate: 护盾恢复速率 / Shield recovery rate
+// shieldRecoveryDelay: 护盾恢复延迟(负值=更快) / Shield recovery delay (negative=faster)
+//
+// --- 抗性属性 / Resistance Attributes ---
+// knockbackResistance: 击退抗性 / Knockback resistance
+// fireProtection: 火焰抗性 / Fire protection
+// electricProtection: 电击抗性 / Electric protection
+// homologousProtection: 同源抗性 / Homologous protection
+// fallProtection: 摔落保护 / Fall protection
+//
+// --- 工具属性 / Tool Attributes ---
+// reachDistance: 触及距离 / Reach distance
+// diggingSpeed: 挖掘速度 / Digging speed
+//
+// --- 其他属性 / Other Attributes ---
+// responseRate: 生命恢复倍率 / Health recovery rate
+// itemDropMultiplier: 物品掉落倍率 / Item drop multiplier
+// jumpBoost: 跳跃提升 / Jump boost
+//
+// --- 击杀叠层(战甲) / Kill Stacks (Warframe) ---
+// killStackHealth: 击杀叠加生命 / Kill stack health
+// killStackShield: 击杀叠加护盾 / Kill stack shield
+// killStackArmor: 击杀叠加护甲 / Kill stack armor
+// killStackSprintSpeed: 击杀叠加冲刺速度 / Kill stack sprint speed
+// killStackShieldRecoveryRate: 击杀叠加护盾恢复 / Kill stack shield recovery
+// killStackShieldRecoveryDelay: 击杀叠加护盾延迟 / Kill stack shield delay
+// killStackFireProtection: 击杀叠加火抗 / Kill stack fire protection
+// killStackElectricProtection: 击杀叠加电抗 / Kill stack electric protection
+// killStackHomologousProtection: 击杀叠加同源抗性 / Kill stack homologous protection
+// killStackResponseRate: 击杀叠加生命恢复 / Kill stack response rate
+// killStackItemDropMultiplier: 击杀叠加掉落 / Kill stack item drop
+// killStackDiggingSpeed: 击杀叠加挖掘速度 / Kill stack digging speed
+//
+// ═══════════════════════════════════════════════════════════════
+// 【常用冲突标签 / Common Conflict Tags】
+// ═══════════════════════════════════════════════════════════════
+//
+// melee_crit_chance: 近战暴击率类 / Melee crit chance category
+// melee_crit_mult: 近战暴伤类 / Melee crit mult category
+// remote_crit_chance: 远程暴击率类 / Remote crit chance category
+// remote_crit_mult: 远程暴伤类 / Remote crit mult category
+// multishot: 多重射击类 / Multishot category
+// attack_range: 攻击范围类 / Attack range category
+// firing_rate: 射速类 / Firing rate category
+// dash_crit_chance: 冲刺暴击类 / Dash crit category
+// dash_range: 冲刺范围类 / Dash range category
+// dash_trigger: 冲刺触发类 / Dash trigger category
+// item_drop_multiplier: 掉落倍率类 / Item drop category
+// digging_speed: 挖掘速度类 / Digging speed category
+//
+// ═══════════════════════════════════════════════════════════════
+
+{
+  "configVersion": 1,
+  "modules": [
+    {
+      "name": "&6示例武器模组 Example Weapon Module",
+      "category": "item",
+      "rarity": "rare",
+      "type": "example_sword_type",
+      "conflictTags": [
+        "melee_crit_chance"
+      ],
+      "attributes": {
+        "meleeCriticalStrikeProbability": 0.6,
+        "attackSpeed": -0.2,
+        "meleeDamage": 1.5
+      },
+      "enabled": false
+    },
+    {
+      "name": "&9示例战甲模组 Example Warframe Module",
+      "category": "warframe",
+      "rarity": "uncommon",
+      "type": "example_armor_type",
+      "conflictTags": [],
+      "attributes": {
+        "armor": 0.5,
+        "health": 0.8
+      },
+      "enabled": false
+    }
+  ]
+}
