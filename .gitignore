@@ -11,4 +11,4 @@ config/jei/
 !/LICENSE
 
 config/oculus.properties
-config/xaerominimap_entities.json
+config/xaero*
