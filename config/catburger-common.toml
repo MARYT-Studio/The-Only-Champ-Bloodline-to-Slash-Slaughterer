@@ -3,11 +3,8 @@
 [Config]
 	#totem effect active?
 	active = false
-	#food max restoration
-	#Range: 1 ~ 20
-	foodMaxRestoration = 18
 	#wake up can reset totem effect cooldown?
-	can_reset = true
+	can_reset = false
 	#totem effect cooldown(tick)
 	#Range: > 0
 	totem_cooldown = 36000
@@ -17,6 +14,9 @@
 	#food restoration form curios effect
 	#Range: 0 ~ 20
 	foodRestoration = 1
+	#food max restoration
+	#Range: 1 ~ 20
+	foodMaxRestoration = 18
 	#health restoration form totem effect
 	#Range: > 0
 	health = 20
